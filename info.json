@@ -1,0 +1,11 @@
+{
+    "name": "Arvius",
+    "website": "",
+    "description": "Arvius DeFi",
+    "explorer": "https://bscscan.com/token/0x07Cbe6abd0De00dC44d6364f69A37f3E86790b3c",
+    "type": "BEP20",
+    "symbol": "AVS",
+    "decimals": 18,
+    "status": "active",
+    "id": "0x07Cbe6abd0De00dC44d6364f69A37f3E86790b3c"
+}
